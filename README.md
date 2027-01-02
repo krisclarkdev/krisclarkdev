@@ -1,6 +1,6 @@
 # Kristopher Clark 👋
 
-### Solutions Architect | Edge Computing Specialist | AI & Homelab Enthusiast
+### Solutions Architect | Edge Computing & AI Infrastructure | Independent AI Researcher
 
 I'm a Solutions Architect specializing in edge infrastructure, distributed systems, and local AI deployments. With over a decade of experience across organizations like VMware, DataStax, and OpenText, I focus on bridging the gap between highly technical concepts and practical, scalable enterprise solutions. 
 
@@ -9,16 +9,17 @@ Currently, as a Solutions Architect at [ZEDEDA](https://zededa.com), I help larg
 [![Website](https://img.shields.io/badge/kristopherclark.com-2864F0?style=for-the-badge&logo=google-chrome&logoColor=white)](https://kristopherclark.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kristopherclarkks/)
 [![Keybase](https://img.shields.io/badge/Keybase-33A0FF?style=for-the-badge&logo=keybase&logoColor=white)](https://keybase.io/krisclarkdev)
-[![Wikidata](https://img.shields.io/badge/Wikidata-006699?style=for-the-badge&logo=wikidata&logoColor=white)](https://www.wikidata.org/wiki/Q138685504)
+[![ORCID](https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0008-3053-6638)
 
 ---
 
 ## 🚀 Active Projects & Engineering Focus
 
 * **Enterprise Edge Computing:** Designing offline-first architectures, zero-touch provisioning, and secure K3s/K8s deployments at the edge for Fortune 500 enterprises.
+* **Independent AI Research:** I design and run a pre-registered research program on small local AI models, registered on OSF ([doi:10.17605/OSF.IO/JQAM9](https://doi.org/10.17605/OSF.IO/JQAM9)).
+* **Local AI Infrastructure:** A self-hosted inference stack on hardware I own: a dual-GPU setup (RTX 3090 + Intel Arc Pro B70) on a k3s cluster, serving local models through my own LiteLLM gateway.
+* **Open Source:** Contributor to vLLM, the vLLM XPU kernels, SGLang, and PyTorch, mostly around Intel GPU inference.
 * **Off-Grid Comms:** Building and deploying custom, solar-powered Meshtastic nodes using ESP32 hardware and custom-designed 3D printed enclosures.
-* **Heavy Homelab Architecture:** Maintaining a robust Proxmox and TrueNAS environment dedicated to self-hosting local LLMs and open-source infrastructure.
-* **OmniRAG:** A local-first AI tool built with Rust and Redis, designed for retrieval-augmented generation (RAG) entirely on-device, purpose-built for edge environments requiring strict data sovereignty.
 
 ---
 
@@ -26,6 +27,9 @@ Currently, as a Solutions Architect at [ZEDEDA](https://zededa.com), I help larg
 
 I am passionate about contributing knowledge back to the engineering community:
 * **Technical Writing:** Contributor to [*The New Stack*](https://thenewstack.io/author/kristopher-clark/).
+* **Recognition:** Named my team's Solutions Architect MVP in January 2026.
+* **Upcoming:** Confirmed speaker at FOSSASIA Summit 2027 in Bangkok, presenting "AI at the Edge: Why Inference Is Leaving the Cloud."
+* **Podcasts:** Guest on [*The Weird Canadian*](https://www.youtube.com/watch?v=5s7MViww_7U) (December 2026), "Paying for AI Every Month? Local AI Breaks the Dependency."
 * **Conference Speaking:** I've presented at major industry events on IoT, edge computing, and telemetry. Check out my talks:
   * 🎤 [Understanding Containers at the Edge with ZEDEDA](https://www.youtube.com/watch?v=xzONB-NTgKg) 
   * 🎤 [Eclipse IoT in Action](https://www.youtube.com/watch?v=UELw9QrlDRI) 
@@ -36,8 +40,8 @@ I am passionate about contributing knowledge back to the engineering community:
 
 ## 🛠️ Core Stack & Tools
 
-**Infrastructure & Edge:** EVE-OS, Kubernetes, Docker, Proxmox, TrueNAS, Vercel, GCP  
-**Development & AI:** Rust, Go, Java, Kotlin, Python, JavaScript, TypeScript, Node.js, Angular, React, Next.js, Local LLMs (Ollama), Redis  
+**Infrastructure & Edge:** EVE-OS, Kubernetes, Docker, Vercel, GCP  
+**Development & AI:** Rust, Go, Java, Kotlin, Python, JavaScript, TypeScript, Node.js, Angular, React, Next.js, vLLM, llama.cpp, LiteLLM, Redis  
 **Hardware & Maker:** ESP32, Arduino, Raspberry Pi, Bambu Lab X1C, LoRaWAN, Meshtastic  
 
 ![EVE-OS](https://img.shields.io/badge/EVE--OS-000000?style=flat-square&logo=linux&logoColor=white)
@@ -77,4 +81,4 @@ curl https://kristopherclark.com/pgp.txt | gpg --import
 ```
 
 <br>
-<sub>Kristopher Clark is a Solutions Architect specializing in EVE-OS, edge Kubernetes, and AI at the edge. Wikidata entity: Q138685504. All views are my own.</sub>
+<sub>Kristopher Clark is a Solutions Architect specializing in EVE-OS, edge Kubernetes, and AI at the edge. ORCID: 0009-0008-3053-6638. All views are my own.</sub>
