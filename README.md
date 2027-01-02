@@ -28,6 +28,7 @@ Currently, as a Solutions Architect at [ZEDEDA](https://zededa.com), I help larg
 I am passionate about contributing knowledge back to the engineering community:
 * **Technical Writing:** Contributor to [*The New Stack*](https://thenewstack.io/author/kristopher-clark/).
 * **Recognition:** Named my team's Solutions Architect MVP in January 2026.
+* **Memberships:** OpenID Foundation — AAuth Working Group (AI agent identity and authorization).
 * **Upcoming:** Confirmed speaker at FOSSASIA Summit 2027 in Bangkok, presenting "AI at the Edge: Why Inference Is Leaving the Cloud."
 * **Podcasts:** Guest on [*The Weird Canadian*](https://www.youtube.com/watch?v=5s7MViww_7U) (December 2026), "Paying for AI Every Month? Local AI Breaks the Dependency."
 * **Conference Speaking:** I've presented at major industry events on IoT, edge computing, and telemetry. Check out my talks:
